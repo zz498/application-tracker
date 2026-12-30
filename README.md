@@ -2,6 +2,10 @@
 
 A personal web app I designed to manage my career-switch job applications — built by directing AI agents, specifying every feature myself, and reviewing/verifying all output. I did not hand-code this app; my hand-written code lives in [js-practice](https://github.com/zz498/js-practice) and [odin-recipes](https://github.com/zz498/odin-recipes).
 
+![Application Tracker screenshot with demo data](screenshot.png)
+
+*Screenshot uses demo data — no personal application details.*
+
 ## Why I built it
 Applying for jobs was eating my time: scattered statuses, repeated form answers, no record of who to contact. I designed a single place to run the whole pipeline.
 
